@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/khuzaima/dev_ws/src/build/my_package/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

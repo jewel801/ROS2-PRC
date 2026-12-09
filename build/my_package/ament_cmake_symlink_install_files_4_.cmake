@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/khuzaima/dev_ws/src/my_package" FILES "/opt/ros/lyrical/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh" "DESTINATION" "share/my_package/environment")

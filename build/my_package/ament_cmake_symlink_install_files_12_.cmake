@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/khuzaima/dev_ws/src/my_package" FILES "/home/khuzaima/dev_ws/src/build/my_package/ament_cmake_index/share/ament_index/resource_index/packages/my_package" "DESTINATION" "share/ament_index/resource_index/packages")
